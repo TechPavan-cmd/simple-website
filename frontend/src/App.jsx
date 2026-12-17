@@ -14,7 +14,7 @@ function App() {
 
   async function fetchMetrics() {
     try {
-      const response = await fetch('/api/metrics');
+      const response = await fetch('/devops-dashboard/api/metrics');
       if (!response.ok) throw new Error('API unavailable');
 
       const data = await response.json();
