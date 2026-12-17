@@ -1,0 +1,14 @@
+
+{
+  "name": "devops-monitoring-backend",
+  "version": "1.0.0",
+  "description": "DevOps server monitoring API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "systeminformation": "^5.25.11"
+  }
+}
